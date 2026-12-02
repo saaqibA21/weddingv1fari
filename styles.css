@@ -455,11 +455,9 @@ body.is-locked {
 }
 
 .hero-content {
-  position: relative;
+  position: absolute;
+  inset: 29% 12% 10%;
   z-index: 2;
-  width: 78%;
-  height: 100%;
-  padding: 23% 4% 11%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -468,14 +466,14 @@ body.is-locked {
 }
 
 .hero-bismillah-block {
-  margin-top: 4px;
-  max-width: 86%;
+  margin-top: 0;
+  max-width: 100%;
 }
 
 .bismillah-arabic {
   margin: 0 0 6px;
   font-family: var(--font-arabic);
-  font-size: clamp(23px, 6.2vw, 36px);
+  font-size: clamp(19px, 4.8vw, 30px);
   font-weight: 700;
   line-height: 1.35;
   color: var(--bronze);
@@ -484,7 +482,7 @@ body.is-locked {
 .bismillah-translation {
   margin: 0;
   font-family: var(--font-heading);
-  font-size: clamp(8.5px, 2vw, 11.5px);
+  font-size: clamp(8px, 1.8vw, 10.5px);
   font-weight: 700;
   letter-spacing: 0.1em;
   line-height: 1.5;
@@ -493,7 +491,7 @@ body.is-locked {
 
 .hero-names-block {
   width: 100%;
-  margin-bottom: 9%;
+  margin-bottom: 6%;
 }
 
 .hero-subtitle {
