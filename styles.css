@@ -362,7 +362,8 @@ body.is-locked {
 .hero-section {
   position: relative;
   z-index: 2;
-  padding: 28px 16px 36px;
+  min-height: 100svh;
+  padding: 56px 16px 72px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -371,22 +372,22 @@ body.is-locked {
 
 @media (min-width: 768px) {
   .hero-section {
-    padding: 44px 36px 52px;
+    padding: 64px 36px 80px;
   }
 }
 
 .hero-lantern {
   position: absolute;
   top: 0;
-  width: 110px;
+  width: 92px;
   height: auto;
   z-index: 2;
   pointer-events: none;
   filter: drop-shadow(0 8px 14px rgba(109, 81, 42, 0.16));
 }
 
-.hero-lantern--left { left: 9%; }
-.hero-lantern--right { right: 9%; transform: scaleX(-1); }
+.hero-lantern--left { left: 4%; }
+.hero-lantern--right { right: 4%; transform: scaleX(-1); }
 
 @media (min-width: 768px) {
   .hero-lantern {
@@ -529,15 +530,17 @@ body.is-locked {
 .framed-section {
   position: relative;
   z-index: 2;
-  padding: 18px 20px 8px;
+  min-height: 94svh;
+  padding: 56px 20px 28px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
 }
 
 @media (min-width: 768px) {
   .framed-section {
-    padding: 28px 56px 12px;
+    padding: 72px 56px 36px;
   }
 }
 
@@ -590,7 +593,7 @@ body.is-locked {
   position: relative;
   width: 100%;
   max-width: 680px;
-  padding: 46px 24px 40px;
+  padding: 56px 26px 52px;
   background-color: rgba(251, 246, 238, 0.72);
   border: 1.5px solid var(--border-gold-strong);
   text-align: center;
@@ -607,7 +610,7 @@ body.is-locked {
 
 @media (min-width: 768px) {
   .golden-frame {
-    padding: 58px 52px 52px;
+    padding: 68px 56px 62px;
   }
 }
 
@@ -778,14 +781,14 @@ body.is-locked {
   width: 240px;
   max-width: 82%;
   height: auto;
-  margin: 28px auto 8px;
+  margin: 48px auto 24px;
   display: block;
 }
 
 @media (min-width: 768px) {
   .section-divider {
     width: 300px;
-    margin: 36px auto 10px;
+    margin: 56px auto 28px;
   }
 }
 
@@ -922,7 +925,12 @@ body.is-locked {
 .venue-section {
   position: relative;
   z-index: 2;
-  padding: 28px 20px 8px;
+  min-height: 82svh;
+  padding: 56px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 
