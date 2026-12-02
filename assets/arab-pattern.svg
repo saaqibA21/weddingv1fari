@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <g id="star8">
+      <!-- Interlocking 8-pointed Islamic geometric star (Rub el Hizb) inspired by the invitation border -->
+      <rect x="-22" y="-22" width="44" height="44" fill="none" stroke="#9E753C" stroke-width="1.1" stroke-opacity="0.24"/>
+      <rect x="-22" y="-22" width="44" height="44" transform="rotate(45)" fill="none" stroke="#9E753C" stroke-width="1.1" stroke-opacity="0.24"/>
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#9E753C" stroke-width="0.9" stroke-opacity="0.2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#9E753C" fill-opacity="0.18"/>
+    </g>
+  </defs>
+  <!-- Subtle background grid lines -->
+  <path d="M0 80 H160 M80 0 V160 M0 0 L160 160 M160 0 L0 160" stroke="#9E753C" stroke-width="0.6" stroke-opacity="0.12" fill="none"/>
+  <use href="#star8" x="80" y="80"/>
+  <use href="#star8" x="0" y="0"/>
+  <use href="#star8" x="160" y="0"/>
+  <use href="#star8" x="0" y="160"/>
+  <use href="#star8" x="160" y="160"/>
+  <!-- Mid-edge diamond links -->
+  <polygon points="80,22 92,34 80,46 68,34" fill="none" stroke="#9E753C" stroke-width="0.85" stroke-opacity="0.18"/>
+  <polygon points="80,114 92,126 80,138 68,126" fill="none" stroke="#9E753C" stroke-width="0.85" stroke-opacity="0.18"/>
+  <polygon points="22,80 34,68 46,80 34,92" fill="none" stroke="#9E753C" stroke-width="0.85" stroke-opacity="0.18"/>
+  <polygon points="114,80 126,68 138,80 126,92" fill="none" stroke="#9E753C" stroke-width="0.85" stroke-opacity="0.18"/>
+</svg>
